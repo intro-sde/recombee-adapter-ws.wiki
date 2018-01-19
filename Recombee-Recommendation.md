@@ -23,6 +23,7 @@ Content:
     }
   }
 ]
+```
 ---
   `GET /user_based` `[userId, count, filter]` Returns a number of user based recommendation with respect to user with given id and considering filter, which is a ReQL query. 
 
