@@ -1,6 +1,6 @@
 ## https://sde-recombee-adapter-ws.herokuapp.com/recombee/recommendation/
 
-  `GET /item_based` `[itemId, count, userId, userImpact, filter]` Returns a number of item based recommendation with respect to item with given id and considering filter, which is a ReQL query.
+  `GET /item_based` `[itemId, count, userId, userImpact, filter, properties]` Returns a number of item based recommendation with respect to item with given id and considering filter, which is a ReQL query. Properties are comma separated attribute names.
 
 Success Response:
 
@@ -25,7 +25,7 @@ Content:
 ]
 ```
 ---
-  `GET /user_based` `[userId, count, filter]` Returns a number of user based recommendation with respect to user with given id and considering filter, which is a ReQL query. 
+  `GET /user_based` `[userId, count, filter, properties]` Returns a number of user based recommendation with respect to user with given id and considering filter, which is a ReQL query. Properties are comma separated attribute names.
 
 Success Response:
 
